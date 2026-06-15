@@ -1,0 +1,126 @@
+/* Zerando as margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    overflow: hidden; /* Esconde a barra de rolagem do navegador */
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* O container que desliza */
+.slider-container {
+    display: flex;
+    width: 500vw; /* 5 slides x 100vw da tela */
+    height: 100vh;
+    transition: transform 0.6s ease-in-out; /* Animação suave de transição */
+}
+
+/* Configuração de cada slide */
+.slide {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Cores de fundo diferentes para cada slide para dar dinâmica */
+#slide-1 { background: linear-gradient(135deg, #1b5e20, #4caf50); }
+#slide-2 { background: linear-gradient(135deg, #2e7d32, #81c784); }
+#slide-3 { background: linear-gradient(135deg, #004d40, #26a69a); }
+#slide-4 { background: linear-gradient(135deg, #33691e, #8bc34a); }
+#slide-5 { background: linear-gradient(135deg, #1b5e20, #000000); }
+
+/* Caixa de conteúdo dentro do slide */
+.content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.content h1 {
+    font-size: 3.5rem;
+    color: #a5d6a7;
+    margin-bottom: 20px;
+}
+
+.content h2 {
+    font-size: 2.5rem;
+    color: #c8e6c9;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.content ul {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+.content ul li {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #e8f5e9;
+}
+
+.content ul li::before {
+    content: "🌱 ";
+}
+
+/* Botões de navegação no rodapé */
+.controls {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    z-index: 100;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #1b5e20;
+    border: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background-color: #a5d6a7;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-restart {
+    margin-top: 30px;
+    background-color: #4caf50;
+    color: white;
+}
+.btn-restart:hover {
+    background-color: #81c784;
+}

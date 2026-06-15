@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech Jovem | O Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="slider-container">
+        
+        <section class="slide" id="slide-1">
+            <div class="content">
+                <h1>AgroTech Jovem</h1>
+                <p>Onde a tecnologia de ponta encontra a força da natureza.</p>
+                <p><em>Deslize para descobrir o futuro sustentável do agronegócio.</em></p>
+            </div>
+        </section>
+
+        <section class="slide" id="slide-2">
+            <div class="content">
+                <h2>Olhos no Céu: Drones Agrícolas</h2>
+                <p>Drones equipados com câmeras especiais sobrevoam as plantações para identificar áreas que precisam de água ou que estão com pragas.</p>
+                <ul>
+                    <li>Menos desperdício de água</li>
+                    <li>Aplicação exata de defensivos</li>
+                    <li>Mais proteção para o solo</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="slide" id="slide-3">
+            <div class="content">
+                <h2>Inteligência Artificial no Campo</h2>
+                <p>Supercomputadores analisam dados do clima, da terra e das sementes para dizer ao produtor o dia exato para plantar e colher.</p>
+                <p>Isso garante safras maiores usando menos recursos da natureza!</p>
+            </div>
+        </section>
+
+        <section class="slide" id="slide-4">
+            <div class="content">
+                <h2>Tratores que se Dirigem Sozinhos</h2>
+                <p>Guiados por GPS e sensores, tratores autônomos trabalham com precisão milimétrica. Eles evitam amassar o solo desnecessariamente, o que mantém a terra fértil e viva por muito mais tempo.</p>
+            </div>
+        </section>
+
+        <section class="slide" id="slide-5">
+            <div class="content">
+                <h2>O Futuro é Verde e Tech!</h2>
+                <p>Um agro forte não precisa destruir. Com inovação, podemos alimentar o mundo e salvar o planeta ao mesmo tempo.</p>
+                <button class="btn-restart" onclick="goToSlide(0)">Voltar ao Início</button>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn" onclick="changeSlide(-1)">&#10094; Anterior</button>
+        <button id="nextBtn" onclick="changeSlide(1)">Próximo &#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
